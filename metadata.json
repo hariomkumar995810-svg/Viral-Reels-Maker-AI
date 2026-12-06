@@ -1,0 +1,6 @@
+{
+  "name": "Viral Reels Maker AI",
+  "description": "Short-form video script studio for creators, influencers, and businesses across Hindi, Hinglish, and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
